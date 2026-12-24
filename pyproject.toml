@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pocketagent-termux"
+version = "0.1.0"
+description = "Agente local offline para Termux/Android ARM64 basado en llama.cpp y SQLite"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "PocketAgent contributors"}]
+dependencies = []
+
+[project.scripts]
+pocketagent = "pocketagent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pocketagent*"]

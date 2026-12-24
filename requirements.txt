@@ -1,0 +1,2 @@
+# Núcleo 100% Python estándar. No se requiere pip para ejecutar.
+# sqlite-vec se intenta cargar como extensión SQLite nativa opcional.
